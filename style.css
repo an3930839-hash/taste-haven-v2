@@ -1,0 +1,341 @@
+/* Reset and base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background-color: #fff;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #222;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+.navbar .logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar a:focus {
+  color: #ffb400;
+  outline: none;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  background: url('https://images.unsplash.com/photo-1600891963933-9601c7c9560e?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.55);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 600px;
+}
+
+.hero-image {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #ffb400;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+  transition: transform 0.3s ease;
+}
+
+.hero-image:hover {
+  transform: scale(1.1);
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  font-weight: 300;
+  color: #f3f3f3;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+}
+
+.hero-content button {
+  background: #ffb400;
+  color: #fff;
+  border: none;
+  padding: 14px 36px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 600;
+  box-shadow: 0 5px 15px rgba(255,180,0,0.7);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.hero-content button:hover,
+.hero-content button:focus {
+  background: #ffa000;
+  transform: scale(1.05);
+  outline: none;
+}
+
+/* Menu Section */
+.menu-section {
+  padding: 100px 20px 60px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.menu-section h2 {
+  font-size: 2.8rem;
+  margin-bottom: 45px;
+  font-weight: 700;
+  color: #222;
+}
+
+.menu-items {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.menu-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  width: 300px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.menu-card h3 {
+  margin: 20px 15px 10px;
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #333;
+}
+
+.menu-card p {
+  padding: 0 15px;
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.menu-card span {
+  display: block;
+  margin: 0 15px 20px;
+  font-weight: 700;
+  color: #ffb400;
+}
+
+/* About Section */
+.about {
+  padding: 80px 20px;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 60px;
+}
+
+.about h2 {
+  font-size: 2.8rem;
+  margin-bottom: 30px;
+  font-weight: 700;
+  color: #222;
+}
+
+.about p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.8;
+}
+
+/* Contact / Reservation Section */
+.contact {
+  background: #fff;
+  padding: 70px 20px 80px;
+  max-width: 1000px;
+  margin: 0 auto 80px; /* centers the entire section */
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column; /* stack title + form vertically */
+  align-items: center; /* center horizontally */
+  justify-content: center; /* center vertically if enough height */
+  text-align: center;
+}
+
+/* Section Title */
+.contact h2 {
+  font-size: 2.8rem;
+  margin-bottom: 40px;
+  font-weight: 700;
+  color: #222;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Container for the image and form (optional image placeholder) */
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Reservation Form (centered) */
+#reservation-form {
+  background: #fff8e1;
+  padding: 35px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(255, 180, 0, 0.3);
+  max-width: 450px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Input fields */
+#reservation-form input {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-size: 1rem;
+  border: 2px solid #ffb400;
+  font-weight: 500;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+#reservation-form input:focus {
+  border-color: #ffa000;
+  box-shadow: 0 0 8px #ffa000;
+}
+
+/* Submit Button */
+#reservation-form button {
+  background: #ffb400;
+  color: #222;
+  cursor: pointer;
+  font-weight: 700;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  box-shadow: 0 6px 18px rgba(255, 180, 0, 0.7);
+  transition: background 0.3s ease, transform 0.2s ease;
+  align-self: center; /* centers the button inside the form */
+}
+
+#reservation-form button:hover,
+#reservation-form button:focus {
+  background: #ffa000;
+  transform: scale(1.05);
+  outline: none;
+}
+
+/* Message below form */
+#form-message {
+  margin-top: 12px;
+  font-style: italic;
+  font-weight: 600;
+  color: #ffb400;
+  min-height: 26px;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .contact {
+    padding: 50px 20px;
+  }
+
+  #reservation-form {
+    padding: 25px 20px;
+    max-width: 100%;
+  }
+}
+
+
+  .contact-image img {
+    width: 100%;
+    max-width: 420px;
+    margin-bottom: 30px;
+  }
+
+  #reservation-form {
+    max-width: 100%;
+    padding: 25px 20px;
+  }
+}

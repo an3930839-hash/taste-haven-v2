@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Taste Haven | Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🍴 Taste Haven</div>
+    <nav>
+      <ul>
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <img
+        src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=400&q=80"
+        alt="Signature Dish"
+        class="hero-image"
+      />
+      <h1>Welcome to Taste Haven</h1>
+      <p>Delicious meals crafted with passion and served with love.</p>
+      <button id="reserve-btn">Reserve a Table</button>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu-section">
+    <h2>Our Menu</h2>
+    <div class="menu-items">
+      <div class="menu-card">
+        <img
+          src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=600&q=80"
+          alt="Italian Pasta"
+        />
+        <h3>Italian Pasta</h3>
+        <p>Creamy Alfredo pasta with herbs and parmesan.</p>
+        <span>$14.99</span>
+      </div>
+      <div class="menu-card">
+        <img
+          src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=600&q=80"
+          alt="Classic Burger"
+        />
+        <h3>Classic Burger</h3>
+        <p>Grilled beef patty, cheddar cheese, and fresh veggies.</p>
+        <span>$10.99</span>
+      </div>
+      <div class="menu-card">
+        <img
+          src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=600&q=80"
+          alt="Garden Salad"
+        />
+        <h3>Garden Salad</h3>
+        <p>Fresh greens with vinaigrette and seasonal toppings.</p>
+        <span>$8.99</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      At Taste Haven, we believe food is an experience. Our chefs blend passion,
+      creativity, and quality ingredients to craft unforgettable dishes.
+    </p>
+  </section>
+
+  <!-- Contact / Reservation Section -->
+  <section id="contact" class="contact">
+    <h2>Reserve a Table</h2>
+    <div class="contact-container">
+      <div class="contact-image">
+       
+      </div>
+      <form id="reservation-form" autocomplete="off">
+        <div class="input-group">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <label for="name">Your Name</label>
+        </div>
+        <div class="input-group">
+          <input type="email" id="email" placeholder="Your Email" required />
+          <label for="email">Your Email</label>
+        </div>
+        <div class="input-group">
+          <input type="date" id="date" required />
+          <label for="date">Date</label>
+        </div>
+        <div class="input-group">
+          <input type="time" id="time" required />
+          <label for="time">Time</label>
+        </div>
+        <button type="submit">Book Now</button>
+        <p id="form-message"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Taste Haven | Crafted with ❤️ by YourName</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
